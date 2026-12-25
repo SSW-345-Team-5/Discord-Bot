@@ -2,7 +2,7 @@ import sys
 import os
 import docx
 import json
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from datetime import datetime
 
 
