@@ -4,7 +4,7 @@ import docx
 import json
 import pandas as pd
 import matplotlib.pyplot as plt
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from datetime import datetime
 
 
